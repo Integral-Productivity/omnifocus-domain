@@ -6,18 +6,18 @@
         "repo": "Integral-Productivity/marketplace-internal"
       }
     },
-    "integral-productivity-labs": {
+    "integral-productivity-partners-internal": {
       "source": {
         "source": "github",
-        "repo": "Integral-Productivity/marketplace-labs"
+        "repo": "Integral-Productivity/marketplace-partners-internal"
       }
     }
   },
   "enabledPlugins": {
-    "compound-engineering@integral-productivity-labs": true,
     "integral-productivity-engineering@integral-productivity-internal": true,
     "product-architecture@integral-productivity-internal": true,
     "software-architecture@integral-productivity-internal": true,
-    "lean-management@integral-productivity-internal": true
+    "lean-management@integral-productivity-internal": true,
+    "compound-engineering@integral-productivity-partners-internal": true
   }
 }
