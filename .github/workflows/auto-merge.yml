@@ -41,7 +41,7 @@ permissions:
 jobs:
   auto-merge:
     name: Auto-Merge
-    uses: Integral-Productivity/reusable-workflows/.github/workflows/reusable-auto-merge.yml@8c04e03324d85c1f0432890946fdd04d30d64325 # v1.6.0
+    uses: Integral-Productivity/reusable-workflows/.github/workflows/reusable-auto-merge.yml@8fae99227405644de8c3d10ad701037fa4f194eb # v1.16.0
     secrets:
       OP_AUTOMERGE_PUBLIC_TOKEN: ${{ secrets.OP_AUTOMERGE_PUBLIC_TOKEN }}
       OP_LABELER_PUBLIC_TOKEN: ${{ secrets.OP_LABELER_PUBLIC_TOKEN }}
